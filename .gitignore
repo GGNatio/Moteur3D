@@ -1,0 +1,28 @@
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled objects
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# SPIR-V compiled shaders (regenerated from GLSL)
+*.spv
+
+# Dependency cache
+_deps/
+
+# User project directories (created at runtime)
+*_Projects/
+
